@@ -1,4 +1,4 @@
-[[https://github.com/Phenomics-KSU/DySense/blob/master/resources/horizontal_logo.png|alt=dysense_logo]]
+[[https://github.com/DySense/DySense/blob/master/resources/horizontal_logo.png|alt=dysense_logo]]
 
 #What Is DySense?
 The Dynamic Sensing Program (DySense) is a free, open-source data collection program that provides the means to obtain, organize and geo-locate sensor data. 
