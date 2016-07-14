@@ -1,7 +1,11 @@
 #Installing DySense
 
 ###Latest Release
-Releases contain pre-packaged zip files for certain operating systems.  These are completely stand-alone meaning you don't have to install anything to your computer.  Follow this link to get to the latest [Release](https://github.com/DySense/DySense/releases/latest) and check under the 'Downloads' section.  If your OS isn't supported or you want the latest source code you should install DySense from source.
+Releases contain pre-packaged zip directories for certain operating systems.  These are completely stand-alone meaning you don't have to install anything to your computer.  Follow this link to get to the latest [Release](https://github.com/DySense/DySense/releases/latest) and check under the 'Downloads' section.  
+
+Once you download and unzip the directory look for a folder named 'dysense_ui/'.  Inside there will be an executable named dysense_ui.exe.  You can create a desktop shortcut to it if you want an easy way to run the program.
+
+If your OS isn't supported or you want the latest source code you should install DySense from source.
 
 ###Installing From Source
  * Install Python 2.7
