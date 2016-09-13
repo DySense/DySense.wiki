@@ -50,7 +50,7 @@ First you need to choose where you want DySense to save all the data it collects
 
 In the Operator Name type in your first and last name (e.g. Kyle McGahee).  For the Platform Name enter TEST and for the Platform Tag enter T123.  Platforms (vehicles, push-carts, etc) follow the same type-tag ID format that sensors do.  The tag should usually be the serial number associated with the platform.  You can type anything in the experiment ID entry.  
 
-For a description of the other settings (Controller Name, Surveyed, etc) please see the Controller Viewer wiki page.
+For a description of the other settings (Controller Name, Surveyed, etc) see the Controller Viewer wiki page.
 
 ###Selecting Data Sources
 Next we need to select which sensors the Controller will use for it's official time/position sources.  On the Main Menu click the 'Select Sources' button and a new dialog will open.  In the Time box select 'test-gps' and in the Position box check the box next to 'test-gps'.  You can have more than one position source (for example if you had 2 accurate GPS's for determining yaw), but you can only have one UTC time source.  Click 'OK'.
@@ -62,7 +62,7 @@ For a more detailed description see the Data Sources wiki page.
 We can now save everything we setup to a single configuration file.  On the Main Menu click the Save Configuration button and a new dialog should appear.  Navigate to where you want to save your sensor configurations at, type in a file name and click save.  
 
 ###Re-Loading Test Configuration
-Once you've successfully saved a configuration file, you can close and re-open the program.  In the Main Menu there should be a "Load Config" button to select the file you just saved.  Once you do this you should have 2 sensors and all of your Controller settings should be re-populated.
+Once you've successfully saved a configuration file, you can close and re-open the program.  In the Main Menu there should be a "Load Config" button to select the file you just saved.  Once you do this you will see the 2 sensors you created and all of your Controller settings will be re-populated.
 
 ##Sessions
 ###Starting a Session
