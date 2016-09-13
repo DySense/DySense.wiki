@@ -48,7 +48,7 @@ The Controller is what manages all the sensors and is in charge of the current '
 ###Entering Controller Settings
 First you need to choose where you want DySense to save all the data it collects.  If you don't already have one created then I would suggest calling it "dysense_output" or "dysense_sessions".  Once you've created that folder, navigate back to the Main Menu and press the Settings button.  Locate the Output Folder field.  Right next to this is a button that says "select".  Click on this and select the folder you created above. 
 
-In the Operator Name type in your first and last name (e.g. Kyle McGahee).  For the Platform Name enter TEST and for the Platform Tag enter T123.  Platforms (vehicles, push-carts, etc) follow the same type-tag ID format that sensors do.  The tag should usually be the serial number associated with the vehicle/station.  You can type anything in the experiment ID entry.  
+In the Operator Name type in your first and last name (e.g. Kyle McGahee).  For the Platform Name enter TEST and for the Platform Tag enter T123.  Platforms (vehicles, push-carts, etc) follow the same type-tag ID format that sensors do.  The tag should usually be the serial number associated with the platform.  You can type anything in the experiment ID entry.  
 
 For a description of the other settings (Controller Name, Surveyed, etc) please see the Controller Viewer wiki page.
 
