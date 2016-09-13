@@ -6,7 +6,7 @@ The Dynamic Sensing Program (DySense) is a free, open-source data collection pro
 Existing in-house data collection programs are typically setup for a certain set of sensors, and it can be time consuming to add/remove sensors as requirements change.  In addition, these programs tend to be closed-source or depend on commercial licenses which discourages integration between various groups.  DySense was designed to address these shortcomings (among many others) and is becoming the new standard for collecting data across multiple platforms such as ground vehicles, UAVs and static sensor nodes.
 
 ###Main Features
- * *Cross Platform* - runs on Windows, Mac or Linux
+ * *Cross Platform* - runs on Windows, Mac or Linux (currently only tested on Windows)
  * *Extendable* - able to support sensor drivers in any major programming language
  * *Live Monitoring* - allows user to view live sensor data and notifies user of any issues
  * *Dynamic* - sensors can be easily added/removed as the program is running, and it's possible to add new types of sensors without manually changing the user-interface.
