@@ -8,13 +8,10 @@ Existing in-house data collection programs are typically setup for a certain set
 ###Main Features
  * *Cross Platform* - runs on Windows, Mac or Linux
  * *Extendable* - able to support sensor drivers in any major programming language
- * *Live Monitoring* - allows user to view live sensor data and can automatically notify user of any issues
- * *Configurable* - supports many common setups (e.g. one GPS, multiple GPS, surveyed position, etc)
+ * *Live Monitoring* - allows user to view live sensor data and notifies user of any issues
  * *Dynamic* - sensors can be easily added/removed as the program is running, and it's possible to add new types of sensors without manually changing the user-interface.
  * *Accurate* - uses the computer clock along with a UTC time source to more precisely time-stamp data samples and can also account for variations in sensor orientation (roll, pitch, yaw)
  * *Distributed* - allows users to remotely interact with sensors or combine multiple computers for more processing power, bandwidth, etc [this feature is still under development]
- * *Lightweight* - can run on a single board computer (SBC) which could be equipped on a UAV or a statically placed out in a field
- * *Scientific* - records extra information ranging from operator name to the units on individual sensor measurements
  * *Community Based* - growing collection of well tested sensor drivers 
 
 #DySense Basics
