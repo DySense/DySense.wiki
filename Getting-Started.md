@@ -15,7 +15,7 @@ If your OS isn't supported or you want the latest source code you should install
  * Look at the output. If any dependency (e.g. pyzmq) failed to install then you'll have to go out and install it yourself.
  * Download and install PyQt4. This can't be installed automatically using the setup.py file.
    * Make sure to download the 32 or 64 bit that's consistent with what version of python you have installed. If you're not sure which python version you have you can tell from one of the top two answers here http://stackoverflow.com/questions/1405913/how-do-i-determine-if-my-python-shell-is-executing-in-32bit-or-64bit-mode-on-os.
- * Run "scripts/DySense.py" which should launch the main window.
+ * Run "scripts/DySense.py" which will launch the main window.
  * If you want you can create a shortcut on your Desktop to the "DySense.py" file
 
 #Using DySense
@@ -29,9 +29,9 @@ We will setup two test sensors, neither requires any actual sensor hardware.
 ###Adding a Test GPS
 The Test GPS sensor reads NMEA messages from a text file instead of from a GPS receiver.
 
-On the Main Menu click the Add Sensor button.  A new dialog should appear.  First we must select the type of sensor we want to add.  Select 'gps_nmea_test' from the drop down list then in the Name field type 'test-gps'.  Normally in the ID box you would type the unique ID associated with the sensor you're using, which is usually the serial number.  However since this is a test sensor you can type 123 or some arbitrary number.  Finally click the "Add" button to actually add the new sensor.
+On the Main Menu click the Add Sensor button.  A new dialog will appear.  First we must select the type of sensor we want to add.  Select 'gps_nmea_test' from the drop down list then in the Name field type 'test-gps'.  Normally in the ID box you would type the unique ID associated with the sensor you're using, which is usually the serial number.  However since this is a test sensor you can type 123 or some arbitrary number.  Finally click the "Add" button to actually add the new sensor.
 
-If successful you should see the name of the sensor (e.g. test-gps) show up in the Sensor List on the left hand side of screen. 
+If successful you will see the name of the sensor (e.g. test-gps) show up in the Sensor List on the left hand side of screen. 
 
 *Note: A sensor ID always follows the format type-tag.  So for our test GPS it would be GNSS-123 where GNSS is the type and 123 is the tag.*
 
@@ -59,10 +59,10 @@ For a more detailed description see the Data Sources wiki page.
 
 ##Configurations
 ###Saving Test Configuration
-We can now save everything we setup to a single configuration file.  On the Main Menu click the Save Configuration button and a new dialog should appear.  Navigate to where you want to save your sensor configurations at, type in a file name and click save.  
+We can now save everything we setup to a single configuration file.  On the Main Menu click the Save Configuration button and a new dialog will appear.  Navigate to where you want to save your sensor configurations at, type in a file name and click save.  
 
 ###Re-Loading Test Configuration
-Once you've successfully saved a configuration file, you can close and re-open the program.  In the Main Menu there should be a "Load Config" button to select the file you just saved.  Once you do this you will see the 2 sensors you created and all of your Controller settings will be re-populated.
+Once you've successfully saved a configuration file, you can close and re-open the program.  In the Main Menu there is a "Load Config" button to select the file you just saved.  Once you do this you will see the 2 sensors you created and all of your Controller settings will be re-populated.
 
 ##Sessions
 ###Starting a Session
