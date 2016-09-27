@@ -1,4 +1,3 @@
-[[https://github.com/DySense/DySense/blob/master/dysense/resources/horizontal_logo.png|alt=dysense_logo]]
 [[images/dysense_horizontal_logo.png]]
 
 #What Is DySense?
