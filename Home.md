@@ -1,4 +1,5 @@
 [[https://github.com/DySense/DySense/blob/master/dysense/resources/horizontal_logo.png|alt=dysense_logo]]
+[[dysense/resources/horizontal_logo.png|alt=dysense_logo]]
 [DySense](dysense/resources/horizontal_logo.png?raw=true "DySense Logo")
 
 #What Is DySense?
