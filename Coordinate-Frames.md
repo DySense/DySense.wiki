@@ -2,7 +2,7 @@ Understanding the main coordinate frames used by DySense is an important part of
 
 #Platform Coordinate Frame
 
-The platform frame is fixed to the platform holding the sensors. The positive axes directions are
+The platform frame is fixed to the platform holding the sensors. The positive axes are
 
  - X - Forward [out of the front of the platform]  
  - Y - Right [out of the right side of the platform]
