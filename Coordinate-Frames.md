@@ -1,4 +1,4 @@
-Understanding the main coordinate frames used by DySense is an important part of being able to use the program effectively.   As a quick reminder every coordinate frame has an origin and a set of 3 axes, X Y and Z.   Typically coordinate frames are attached to different object (bodies) that you care about.  In DySense these objects are sensors, the platform and the world.   
+Understanding the main coordinate frames used by DySense is an important part of being able to use the program effectively.  As a quick reminder every coordinate frame has an origin and a set of 3 axes, X Y and Z.   Typically coordinate frames are attached to different object (bodies) that you care about.  In DySense these objects are sensors, the platform and the world.   
 
 #Platform Coordinate Frame
 
