@@ -1,4 +1,4 @@
-Orientation allows us to describe how one body (or coordinate frame) is oriented relative to another frame.  If you haven't read the Coordinate Frame wiki page yet then do that now.   There are many different ways to describe orientation, but in DySense the only description that's a good fit is Euler Angles which are explained more below.
+Orientation allows us to describe how one body (or coordinate frame) is oriented relative to another frame.  If you haven't read the Coordinate Frame wiki page yet then do that now.   There are many different ways to describe orientation, but in DySense the only description that's a good fit is Euler angles which are explained more below.
 
 #Why do we care about orientation?
 
@@ -14,7 +14,7 @@ If you don't care about orientation that's perfectly fine! Orientation is option
 
 #Representing Orientation
 
-In DySense, orientation is represented as Euler Angles, which is a sequence of 3 rotations.   It's much easier to visualize this, which wikipedia already does really well, so check out the link.
+In DySense, orientation is represented as Euler angles, which is a sequence of 3 rotations.   It's much easier to visualize this, which wikipedia already does really well, so check out the link.
 
 https://en.wikipedia.org/wiki/Euler_angles#Relationship_with_physical_motions
 
@@ -26,7 +26,7 @@ Unfortunately with Euler angles there are a lot of different representations dep
 
 Notice the word *new*.  Each time you rotate the frame you change the other two axes, and those new axes are what you rotate around next.  
 
-Each time you rotate you do so by a certain angle.  So 3 rotations = 3 Euler Angles.   The z-y'-x'' sequence above usually refers to these angles as yaw, pitch and roll.   These are the names that DySense uses, but they are typically listed as (roll, pitch, yaw).    These angles are always stored in degrees.   Yaw is sometimes referred to as heading.
+Each time you rotate you do so by a certain angle.  So 3 rotations = 3 Euler angles.   The z-y'-x'' sequence above usually refers to these angles as yaw, pitch and roll.   These are the names that DySense uses, but they are typically listed as (roll, pitch, yaw).    These angles are always stored in degrees.   Yaw is sometimes referred to as heading.
 
 As an example we may want to represent to the orientation of our platform frame with respect to the world North-East-Down frame.   To understand what this means we first align the two frames so Forward=North, Right=East and Down=Down.   This is the orientation where all 3 angles are zero.  So 0 yaw is when facing north and 0 roll and 0 pitch is when the platform is parallel to the earth which makes sense.   
 
@@ -61,9 +61,9 @@ There are multiple sets of (roll, pitch, yaw) angles that correspond to the exac
    - Pitch between +/- 90 degrees
    - Yaw between +/- 180 degrees
 
-When you pitch +/- 90 degrees there is a singularity commonly called "gimbal lock" where the X and Z axes become aligned and you lose a degree of freedom.   This would correspond to a camera looking straight ahead (+90 pitch) or straight backwards (-90 pitch).   While nothing "breaks" when this happens you can get a very large changes in Euler Angles that correspond to very small changes in orientation.  For example the angles (90, 89, 90) and (0, 90, 0) are only 1 degree apart.   As a way to conceptually understand this imagine flying over the north pole of the Earth, your longitude could change a lot even though you didn't fly very far.  
+When you pitch +/- 90 degrees there is a singularity commonly called "gimbal lock" where the X and Z axes become aligned and you lose a degree of freedom.   This would correspond to a camera looking straight ahead (+90 pitch) or straight backwards (-90 pitch).   While nothing "breaks" when this happens you can get a very large changes in Euler angles that correspond to very small changes in orientation.  For example the angles (90, 89, 90) and (0, 90, 0) are only 1 degree apart.   As a way to conceptually understand this imagine flying over the north pole of the Earth, your longitude could change a lot even though you didn't fly very far.  
 
 As mentioned about there a lot of different representations depending on a lot of different things.   In a perfect world roll, pitch and yaw would only refer to the rotation sequence defined above, however some applications will re-use this terminology with different sequences, so when you're using orientation it's sometimes a good idea to convert the angles into an unambiguous form, such as a rotation matrix or quaternion.  
 
-If you're interested in learning more about Euler Angles this is a great reference
+If you're interested in learning more about Euler angles this is a great reference
 http://danceswithcode.net/engineeringnotes/rotations_in_3d/rotations_in_3d_part1.html
