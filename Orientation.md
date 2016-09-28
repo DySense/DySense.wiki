@@ -32,7 +32,7 @@ As an example we may want to represent to the orientation of our platform frame 
 
 Then we first yaw about the down axis, then pitch about the new "right" (y) axis, then finally roll about the new "forward" (x) axis.  
 
-An very important thing to know is what defines a positive rotation versus a negative rotation.   It's easy to remember using the right-hand rule shown in the figure below.   Using your right hand simply point your thumb in the direction of the axis your rotating around and the direction the rest of your 4 fingers curl in is a positive rotation.
+An very important thing to know is what defines a positive rotation versus a negative rotation.   It's easy to remember using the right-hand rule shown in the figure below.   Using your right hand simply point your thumb in the direction of the axis you're rotating around and the direction the rest of your 4 fingers curl in is a positive rotation.
 
 [[images/right_hand_rule.png]] 
 
