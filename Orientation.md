@@ -65,7 +65,7 @@ There are multiple sets of (roll, pitch, yaw) angles that correspond to the exac
 
 When you pitch +/- 90 degrees there is a singularity commonly called "gimbal lock" where the X and Z axes become aligned and you lose a degree of freedom.   This would correspond to a camera looking straight ahead (+90 pitch) or straight backwards (-90 pitch).   While nothing "breaks" when this happens you can get very large changes in Euler angles that correspond to very small changes in orientation.  For example the angles (90, 89, 90) and (0, 90, 0) are only 1 degree apart.   As a way to conceptually understand this imagine flying over the north pole of the Earth, your longitude will change very rapidly even though you didn't fly very far.  
 
-As mentioned about there a lot of different representations depending on a lot of different things.   In a perfect world roll, pitch and yaw would only refer to the rotation sequence defined above, however some applications will re-use this terminology with different sequences, so when you're using orientation it's sometimes a good idea to convert the angles into an unambiguous form, such as a rotation matrix or quaternion.  
+As mentioned above there a lot of different representations depending on a lot of different things.   In a perfect world roll, pitch and yaw would only refer to the rotation sequence defined above, however some applications will re-use this terminology with different sequences, so when you're using orientation it's sometimes a good idea to convert the angles into an unambiguous form, such as a rotation matrix or quaternion.  
 
 If you're interested in learning more about Euler angles this is a great reference
 http://danceswithcode.net/engineeringnotes/rotations_in_3d/rotations_in_3d_part1.html
