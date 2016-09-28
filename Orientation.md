@@ -52,7 +52,9 @@ https://www.pololu.com/product/2741
 
 These IMU's sometimes contain electronic compasses, also known as magnetometers, which allow you to measure yaw.   However these can be hard to calibrate and don't work well around metal since it uses the earth's magnetic field.
 
-Another solution for determining yaw, which is much more expensive, is to use real-time kinematic GPS with more than 2 antennas which is shown on the Coordinate Systems wiki page.  These two antennas can either be attached to the same receiver, such as the BX982, or be attached to two separate receivers.  In the latter case the yaw is "derived" in post-processing using the latitude and longitude of each individual receiver.
+Another solution for determining yaw, which is much more expensive, is to use real-time kinematic GPS with  2 antennas which is shown on the Coordinate Systems wiki page.  These two antennas can either be attached to the same receiver, such as the BX982, or be attached to two separate receivers.  In the latter case the yaw is "derived" in post-processing using the latitude and longitude of each individual receiver.
+
+At the time this was written DySense only supports an IMU by New Earth Robotics which is no longer available.
 
 # Problems with Euler Angles
 
