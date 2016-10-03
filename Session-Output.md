@@ -32,7 +32,7 @@ Every file that contains text is saved with some type of encoding.  This is a wa
 DySense outputs regular text (*.txt) files as well as CSV and YAML files.
 
 ###CSV
-The CSV file format stands for Comma-Separated Values.  Like the name implies this separates each piece of information, or value, (e.g. time, temperature, etc) with commas.  If a value contains a comma then that value is saved in quotes, for example "this, sentence is a single value".   These files can be edited in a text editor or in a program like Excel.  Note that these files can be saved as an Excel workbook if you want to add graphs and charts using the "Save File As..." option. 
+The CSV file format stands for Comma-Separated Values.  Like the name implies this separates each piece of information, or value, (e.g. time, temperature, etc) with commas.  If a value contains a comma then that value is saved in quotes, for example "this, sentence is a single value".   These files can be edited in a text editor or in a program like Excel.  CSV files can be saved as an Excel workbook if you want to add graphs and charts using the "Save File As..." option. 
 
 DySense uses a "#" character at the start of a line to denote it's a comment line.  This is not a standard, but it helps differentiate between the names of columns and the data stored in those columns. 
 
@@ -66,7 +66,7 @@ Only the UNIX time-stamp is stored for each reading which is then used during th
 
 ##data_files/
 
-This directory contains one sub-directory for each sensor which generates "file data".  These files for a certain sensor, for example images, are saved in the sensor sub-directory.  
+This directory contains one sub-directory for each sensor which generates "file data".  Each sub-directory holds the files, for examples images, of its corresponding sensor. 
 
 The naming format for the directory is  
 [sensor name]\_[sensor type]\_[sensor tag]/  
