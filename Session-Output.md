@@ -38,7 +38,7 @@ All data logs and a couple other files use the Comma-Separate Value file format.
 DySense uses a "#" character at the start of a line to denote it's a comment line.  This is not a standard, but it helps differentiate between the names of columns and the data stored in those columns. 
 
 For example  
-#utc_time, image_name <--- this is a comment line
+\#utc_time, image_name <--- this is a comment line  
 1473886705.147807, CAM_202032_20160914_085825_IMG_1.JPG
 
 ###YAML
