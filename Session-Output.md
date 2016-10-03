@@ -13,8 +13,7 @@ For example each session directory has the following parts:
  - **Session start date**
  - **Session start time**
 
-These 4 pieces of information are combined as
-
+These 4 pieces of information are combined as  
 PHEMU_P-001_20160926_134423/
 
 In some cases dates and times will be represented in a Unix timestamp format, which is the number of seconds since Jan. 1st, 1970.   This is commonly used to time stamp sensor measurements rather than used as part of a file or directory name.   
@@ -30,7 +29,7 @@ It's also useful to know the meaning of different words used in this wiki page. 
 
 Every file that contains text is saved with some type of encoding.  This is a way to convert between characters (e.g. "B") and the sequence of 0's and 1's that represent that character.  Every file saved by DySense uses the UTF8 encoding.  Unfortunately text files usually don't contain this information,  so you'll need to tell whatever program you're using to view the file (Excel, notepad++, etc) that it has a UTF8 encoding.   The nice thing about UTF8 is that for standard characters such as numbers and letters it has the same representation as the ASCII encoding, so most of the time you won't need to change anything.      
 
-In addition to regular text (.txt) files DySense also outputs CSV and YAML files.
+DySense outputs regular text (*.txt) files as well as CSV and YAML files.
 
 ###CSV
 All data logs and a couple other files use the Comma-Separate Value file format.  Like the name implies this separates each piece of information, or value, (e.g. time, position, etc) with commas.  If a value contains a comma then that value is saved in quotes, for example "this, sentence is a single value".   These files can be edited in a text editor or in a program like Excel.  Note that these files can be saved as an Excel workbook if you want to add graphs and charts using the "Save File As..." option. 
@@ -58,8 +57,8 @@ Also note that sensor data into split up into 2 groups:
 
 This directory contains one file for each sensor which stores all the textual data generated during the session.  
 
-The naming format is [sensor name]_[sensor tag]_[session start date]_[session start time].csv
-for example
+The naming format is [sensor name]_[sensor tag]_[session start date]_[session start time].csv  
+for example  
 cam-1_CAM_202032_20160914_155824.csv
 
 Only the UNIX time-stamp is stored for each reading which is then used during the post-processing step to calculate other information about the reading such as position, orientation and height above ground.
@@ -68,15 +67,15 @@ Only the UNIX time-stamp is stored for each reading which is then used during th
 
 This directory contains one sub-directory for each sensor which generates "file data".  These files for a certain sensor, for example images, are saved in the sensor sub-directory.  
 
-The naming format for the directory is 
-[sensor name]_[sensor type]_[sensor tag]/
-for example
+The naming format for the directory is  
+[sensor name]_[sensor type]_[sensor tag]/  
+for example  
 cam-1_CAM_50203213/
 
-And the naming format for the actual files are 
-[sensor type]_[sensor tag]_[file date]_[file time]_[file description/type]_[file number].[extension]
-for example
-CAM_50203213_20160914_085825_IMG_1.JPG
+And the naming format for the actual files are   
+[sensor type]_[sensor tag]_[file date]_[file time]_[file description/type]_[file number].[extension]  
+for example  
+CAM_50203213_20160914_085825_IMG_1.JPG  
 
 ##sensor_info/
 
@@ -86,9 +85,9 @@ This directory contains one YAML file for each sensor.   These YAML files contai
   - list of sensor output data and units (e.g. temperature in celcius)
   - list of sensor settings (e.g. baud rate)
 
-The naming format is
-[sensor name]_[sensor type]_[sensor tag].yaml
-for example
+The naming format is  
+[sensor name]_[sensor type]_[sensor tag].yaml  
+for example  
 cam-1_CAM_50203213.yaml
 
 ##session_info.csv
