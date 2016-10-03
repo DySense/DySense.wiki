@@ -8,10 +8,10 @@ All dates/times unless stated otherwise are UTC.
 Within a file or directory name, different pieces of information are separated by an underscore "_" and different parts of a certain piece of information are separated by a hyphen minus "-"
 
 For example each session directory has the following parts:
- - **platform type** - example "PHEMU"
- - **platform tag** - example "P-001"
- - **session start date**
- - **session start time**
+ - **platform type** - "PHEMU"
+ - **platform tag** - "P-001"
+ - **session start date** - 20160926
+ - **session start time** - 134423
 
 These 4 pieces of information are combined as  
 PHEMU_P-001_20160926_134423/
@@ -58,7 +58,7 @@ Also note that sensor data is split into 2 groups:
 This directory contains one file for each sensor which stores all the textual data generated during the session.  
 
 The naming format is 
-[sensor name]\_[sensor tag]\_[session start date]\_[session start time].csv  
+[sensor name]\_[sensor type]\_[sensor tag]\_[session start date]\_[session start time].csv  
 for example  
 cam-1_CAM_202032_20160914_155824.csv
 
