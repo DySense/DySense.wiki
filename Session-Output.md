@@ -69,12 +69,12 @@ Only the UNIX time-stamp is stored for each reading which is then used during th
 This directory contains one sub-directory for each sensor which generates "file data".  These files for a certain sensor, for example images, are saved in the sensor sub-directory.  
 
 The naming format for the directory is  
-[sensor name]_[sensor type]_[sensor tag]/  
+[sensor name]\_[sensor type]\_[sensor tag]/  
 for example  
 cam-1_CAM_50203213/
 
 And the naming format for the actual files are   
-[sensor type]_[sensor tag]_[file date]_[file time]_[file description/type]_[file number].[extension]  
+[sensor type]\_[sensor tag]\_[file date]\_[file time]\_[file description/type]\_[file number].[extension]  
 for example  
 CAM_50203213_20160914_085825_IMG_1.JPG  
 
@@ -87,7 +87,7 @@ This directory contains one YAML file for each sensor.   These YAML files contai
   - list of sensor settings (e.g. baud rate)
 
 The naming format is  
-[sensor name]_[sensor type]_[sensor tag].yaml  
+[sensor name]\_[sensor type]\_[sensor tag].yaml  
 for example  
 cam-1_CAM_50203213.yaml
 
