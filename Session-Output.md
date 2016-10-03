@@ -58,7 +58,7 @@ Also note that sensor data is split into 2 groups:
 This directory contains one file for each sensor which stores all the textual data generated during the session.  
 
 The naming format is 
-[sensor name]_[sensor tag]_[session start date]_[session start time].csv  
+[sensor name]\_[sensor tag]\_[session start date]\_[session start time].csv  
 for example  
 cam-1_CAM_202032_20160914_155824.csv
 
