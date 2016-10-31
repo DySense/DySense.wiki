@@ -18,7 +18,7 @@ PHEMU_P-001_20160926_134423/
 
 In some cases dates and times will be represented in a Unix timestamp format, which is the number of seconds since Jan. 1st, 1970.   This is commonly used to time stamp sensor measurements rather than used as part of a file or directory name.   
 
-It's also useful to know the meaning of different words used in this wiki page.  These different words and examples are listed below.  Unfortunately if you're reading the source code a couple of these names, like sensor id, have a different meaning.   If you can't find this documented then post an issue on Github. 
+It's also useful to know the meaning of different words used in this wiki page.  These different words and examples are listed below.  
  - **sensor name**: cam-1 (human readable name assigned by user)
  - **sensor type**: CAM (standard sensor prefix)
  - **sensor tag**: 101413 (usually serial number)
