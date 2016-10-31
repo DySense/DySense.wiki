@@ -1,4 +1,4 @@
-Sources refer to the individual sensors that are used to provide 'standard' information to the rest of the program.   Currently, there are four types of data sources: time, position, orientation, and height above ground.   To change which sensors are selected for these different sources use the "Selected Sources" button on the Main Menu of the DySense GUI.   The 'tags' property in the 'sensor_metadata.yaml' file lists which types of sensors can be used for different sources.  
+Sources refer to the individual sensors that are used to provide 'standard' information to the rest of the program.   Currently, there are four types of data sources: time, position, orientation, and height above ground.   To change which sensors are selected for these different sources use the "Select Sources" button on the Main Menu of the DySense GUI.   The 'tags' property in the 'sensor_metadata.yaml' file lists which types of sensors can be used for different sources.  
 
 # Time Source
 
@@ -14,4 +14,4 @@ There are three angles that can be independently selected.   All three of these 
 
 # Height Sources
 
-The optional height sources are used to measure how high origin of the platform frame is above the ground.  If there are multiple height sensors then the default is to average the measurements during post-processing.   If no distance sensors are available for measuring height above ground then a fixed value can be entered.  This value should be the height of platform frame (i.e. the height of the GPS antenna).  If a fixed height is entered and a height sensor is selected then the fixed height is only used when there is no height measurement corresponding to a certain time range.  
+The optional height sources are used to measure how high the origin of the platform frame is above the ground.  If there are multiple height sensors then the default is to average the measurements during post-processing.   If no height sensors are available then a fixed value can be manually entered.  This value should be the height of platform frame (i.e. the height of the GPS antenna).  If a fixed height is entered and a height sensor is selected then the fixed height is only used when there is no height measurement corresponding to a certain time range.  
