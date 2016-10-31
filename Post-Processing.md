@@ -11,4 +11,4 @@ If it doesn't already exist, the processing.py script will create a new director
 
 If you look in this directory you will find a 'tagged_logs/' directory that contains a data log for every sensor with its corresponding position, orientation, and height above ground.   If a sensor measurement didn't have a corresponding GPS measurement to determine its position, then the measurement will not be included in this post-processed data log.  
 
-There is also a platform state log, for example "platform_state_20160919_134426.csv", that contains the position, orientation and height above ground of the origin of the platform coordinate frame (see the Coordinate Systems wiki page).
+There is also a platform state log, for example "platform_state_20160919_134426.csv", that contains the position, orientation and height above ground of the origin of the platform coordinate frame (see the Coordinate Frames wiki page).
