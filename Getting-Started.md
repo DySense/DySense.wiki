@@ -65,7 +65,22 @@ We can now save everything we setup to a single configuration file.  On the Main
 Once you've successfully saved a configuration file, you can close and re-open the program.  In the Main Menu there is a "Load Config" button to select the file you just saved.  Once you do this you will see the 2 sensors you created and all of your Controller settings will be re-populated.
 
 ##Sessions
-###Starting a Session
+In order to start saving data you must first start a session.   Follow these steps to start a session:
+
+1. Add the sensors you want to use, select your sources, and enter settings (e.g. operator name).  This is usually done by loading a configuration file.  
+2. On the Main Menu, click the "Setup" button.  
+3. In the sensor list make sure the small, circle icon next to every sensor is green.  
+4. Press the "Start" button to the right of the "Setup" button.   The text above the Setup button should change to "Session: Started".   Also, the small 'P' in the sensor list icons should disappear which relays that the sensors are no longer paused.
+5. If you need to use the "Pause" button to temporarily stop collecting data, then use "Start" button again to resume the session.  
+6. When finished collecting data, press the "End" button, verify the settings are correct, and type any notes about the session that you want to remember for later.  
+7. That's it!  You can use the "Session Output" button in the Extras Menu to open the folder containing all the output files for the most recent session.  
+
+Always double check the following 2 things to ensure data is being collected:
+ * The Main Menu should say "Session: Started"
+ * The small icons in the sensor list should be green without a P inside the green circle.  
+
+If you ever lose a necessary sensor, for example the GPS stops working, then the session will automatically suspend (pause) itself until the issue is resolved, in which case it will automatically start again.
+
 
 
 
