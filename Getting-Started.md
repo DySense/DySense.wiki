@@ -8,6 +8,7 @@ Once you download and unzip the directory use DySense.exe to run the program.  Y
 If your OS isn't supported or you want the latest source code you should install DySense from source.
 
 ###Installing From Source
+Instead of using the latest relase, you can clone the most recent source code using the following instructions:
  * Install Python 2.7 and Git
  * On the main repository page locate the "Clone or Download" button, click it, and copy the URL to the clipboard.  It should be something like https://github.com/DySense/DySense.git
  * In git bash go to the folder you want to clone DySense into and type "git clone [URL]" where [URL] is from the last step. 
