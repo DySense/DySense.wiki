@@ -8,11 +8,11 @@ Once you download and unzip the directory use DySense.exe to run the program.  Y
 If your OS isn't supported or you want the latest source code you should install DySense from source.
 
 ###Installing From Source
- * Install Python 2.7
- * Install setuptools https://pypi.python.org/pypi/setuptools#installation-instructions
-   * If on Windows follow the [Windows (Simplified)] instructions of simply downloading and running ez_setup.py
- * In a command shell navigate to the base DySense folder (e.g. C:/Users/AccountName/DySense) and run either "setup.py install" if you just want the newest code or "setup.py develop" if you'll be making changes.
- * Look at the output. If any dependency (e.g. pyzmq) failed to install then you'll have to go out and install it yourself.
+ * Install Python 2.7 and Git
+ * On the main repository page locate the "Clone or Download" button, click it, and copy the URL to the clipboard.  It should be something like https://github.com/DySense/DySense.git
+ * In git bash go to the folder you want to clone DySense into and type "git clone <URL>" where URL is from the last step. 
+ * In a command shell navigate to the newly created DySense folder and run "python setup.py develop".
+ * Look at the output. If any dependency (e.g. pyzmq) failed to install then you'll have to go out and install it yourself.  If you get any errors, then fix them and keep running "setup.py develop" until it completes successfully.
  * Download and install PyQt4. This can't be installed automatically using the setup.py file.
    * Make sure to download the 32 or 64 bit that's consistent with what version of python you have installed. If you're not sure which python version you have you can tell from one of the top two answers here http://stackoverflow.com/questions/1405913/how-do-i-determine-if-my-python-shell-is-executing-in-32bit-or-64bit-mode-on-os.
  * Run "scripts/DySense.py" which will launch the main window.
