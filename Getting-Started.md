@@ -10,7 +10,7 @@ If your OS isn't supported or you want the latest source code you should install
 ###Installing From Source
  * Install Python 2.7 and Git
  * On the main repository page locate the "Clone or Download" button, click it, and copy the URL to the clipboard.  It should be something like https://github.com/DySense/DySense.git
- * In git bash go to the folder you want to clone DySense into and type "git clone <URL>" where URL is from the last step. 
+ * In git bash go to the folder you want to clone DySense into and type "git clone [URL]" where [URL] is from the last step. 
  * In a command shell navigate to the newly created DySense folder and run "python setup.py develop".
  * Look at the output. If any dependency (e.g. pyzmq) failed to install then you'll have to go out and install it yourself.  If you get any errors, then fix them and keep running "setup.py develop" until it completes successfully.
  * Download and install PyQt4. This can't be installed automatically using the setup.py file.
