@@ -1,7 +1,7 @@
 [[images/dysense_horizontal_logo.png]]
 
 #What Is DySense?
-The Dynamic Sensing Program (DySense) is a free, open-source data collection program that provides the means to obtain, organize and geo-locate sensor data. 
+The Dynamic Sensing Program (DySense) is a free, open-source data collection program that provides the means to obtain, organize, and geo-locate sensor data. 
 
 Existing in-house data collection programs are typically setup for a certain set of sensors, and it can be time consuming to add/remove sensors as requirements change.  In addition, these programs tend to be closed-source or depend on commercial licenses which discourages integration between various groups.  DySense was designed to address these shortcomings (among many others) and is becoming the new standard for collecting data with mobile platforms.
 
