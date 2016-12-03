@@ -1,4 +1,4 @@
-This file describes the contents of the sensor_metadata.yaml file.  Users won't need to change this file unless they're editing a sensor driver, or creating a driver for a new type of sensor.  Since it's a markup (YAML) file you have to be careful about correct spacing and punctuation. 
+This page describes the contents of the sensor_metadata.yaml file.  Users won't need to change this file unless they're editing a sensor driver, or creating a driver for a new type of sensor.  Since it's a markup (YAML) file you have to be careful about correct spacing and punctuation. 
 
 The metadata contains several different parts:
 
