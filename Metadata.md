@@ -19,6 +19,12 @@ The metadata contains several different parts:
  * _TRMB_ - driver using special Trimble NMEA messages.
  * _IMUB_ - inertial measurement unit plus battery measurement
 
+**tags** - list of special identifiers that mark this sensor as have one or more special characteristics.  The following tags are supported.
+  * _time_ - means the sensor can be used as a UTC time source
+  * _position_ - means the sensor can be used as a position source
+ 
+There are also different tags that can be applied to sensor settings or output data.  This is described more below.
+
 **settings** - this is a list of settings that the user can specify and will be sent to the sensor driver when it is first created.   Each setting element can have the following properties:
  * _name_ (required) - unique setting name
  * _type_ (required) - data type of setting (float, string, int, bool)
@@ -26,13 +32,8 @@ The metadata contains several different parts:
  * _units_ (optional) - units of setting (e.g. Hz or seconds)
  * _default_value_ (optional) - value that will be populated when sensor is first added
  * _min_value_ (optional) - smallest allowed value
- * _max_value_ (optional) - largest allowed value 
- 
-**tags** - list of special identifiers that mark this sensor as have one or more special characteristics.  The following tags are supported.
-  * _time_ - means the sensor can be used as a UTC time source
-  * _position_ - means the sensor can be used as a position source
- 
-There are also different tags that can be applied to the output data which is described below.
+ * _max_value_ (optional) - largest allowed value
+ * _tags_ (optional) - list of identifiers.  Right now the only supported tag is _changeable_ which indicates that the setting can be changed after the driver is already running.  This then must be supported by the sensor driver.  See test_sensor_python for an example of how to do this.
 
 **data** - list of the pieces of data that the sensor driver returns to the rest of the program.  The order is important because it must match the order that the sensor returns the data in.   It's important to know that UTC time and system time are the first two pieces of data passed back for every single sensor. This is a standard, and so those 2 pieces of data should not be listed here.
  * _name_, _type_, _description_, _units_ - same as **settings** elements.
