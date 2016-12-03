@@ -6,7 +6,7 @@ The metadata contains several different parts:
 
 **version** - Version of the sensor metadata.  Should start at 1.0. If something is added to the metadata, but it's still compatible with old versions, then increment the minor version (e.g. 1.1).  If something is edited or removed, and is a breaking change, then increment the major version (e.g. 2.0)
 
-**type** - unique identifier for each type of sensor.  Each sensor has a unique ID that is type + tag.  The tag is usually the serial number, so the type helps to avoid issues if two serial numbers are the same between different brands of sensors.  So ideally each brand would have it's own type, but that's not the case for legacy reasons.  Look through the following types to see if one matches your sensor, if not then create a new (unique) one that's 4 or less letters in all caps and add it to this list.
+**type** - unique identifier for each type of sensor.  Each sensor has a unique ID that is type + tag.  The tag is usually the serial number, so the type helps to avoid issues if two serial numbers are the same between different brands of sensors.  So ideally each brand would have it's own type, but that's not the case for legacy reasons.  If adding a new sensor then look through the following types to see if one matches your sensor, if not then create a new (unique) one that's 4 or less letters in all caps and add it to this list.
 
  * _TEST_ - drivers used to test DySense by creating fake data - not actual sensors
  * _KIN_ - kinect 
@@ -19,14 +19,14 @@ The metadata contains several different parts:
  * _TRMB_ - driver using special Trimble NMEA messages.
  * _IMUB_ - inertial measurement unit plus battery measurement
 
-**settings** - this is a list of settings that the user can specify and will be sent to your sensor driver when it is first created.   Each setting element can have the following properties:
+**settings** - this is a list of settings that the user can specify and will be sent to the sensor driver when it is first created.   Each setting element can have the following properties:
  * _name_ (required) - unique setting name
- * _type_ (required) - data type of setting.  (float, string, int, bool)
- * _description_ (optional) - provide information about what setting means and any ranges / special values.
- * _units_ (optional) - setting units
- * _default_value_ (optional) - value that will be populated when sensor is first added.
- * _min_value_ (optional) - smallest allowed value if numeric
- * _max_value_ (optional) - largest allowed value  if numeric
+ * _type_ (required) - data type of setting (float, string, int, bool)
+ * _description_ (optional) - provide information about what setting means and any special values
+ * _units_ (optional) - units of setting (e.g. Hz or seconds)
+ * _default_value_ (optional) - value that will be populated when sensor is first added
+ * _min_value_ (optional) - smallest allowed value
+ * _max_value_ (optional) - largest allowed value 
  
 **tags** - list of special identifiers that mark this sensor as have one or more special characteristics.  The following tags are supported.
   * _time_ - means the sensor can be used as a UTC time source
