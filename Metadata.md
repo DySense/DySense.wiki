@@ -1,8 +1,8 @@
-This page describes the contents of the sensor_metadata.yaml file located at dysense/metadata/.  Users won't need to change this file unless they're editing a sensor driver, or creating a driver for a new type of sensor.  Since it's a markup (YAML) file you have to be careful about correct spacing and punctuation. 
+This page describes the contents of the sensor_metadata.yaml file located at dysense/metadata/.  Users won't need to change this file unless they're editing a sensor driver, or creating a driver for a new type of sensor.  Since it's a markup (YAML) file you have to be careful about correct spacing and punctuation.  
 
 The metadata contains several different parts:
 
-**driver name** - unique name for the sensor driver (e.g. test_sensor_python).  Uses all lowercase with underscores.
+**driver name** - unique name for the sensor driver (e.g. test_sensor_python).  
 
 **version** - Version of the sensor metadata.  Should start at 1.0. If something is added to the metadata, but it's still compatible with old versions, then increment the minor version (e.g. 1.1).  If something is edited or removed, and is a breaking change, then increment the major version (e.g. 2.0)
 
