@@ -4,7 +4,7 @@ Developing a driver for a new type of sensor isn't too difficult, especially aft
 The first step is to add a new entry to the file  
 dysense/metadata/sensor_metadata.yaml  
 
-which is described in the Metadata wiki page.  By far the easiest thing to do is to copy and paste the metadata for an existing sensor, and then modify it to match your sensor.
+which is described in the Metadata wiki page.  The easiest thing to do is to copy and paste the metadata for an existing sensor, and then modify it to match your sensor.
 
 ##Developing New Sensor
 The first thing you have to consider is what programming language you're going to use.  If you have a choice, then you should strongly consider writing your driver in python.   Python drivers can run as threads instead of processes, and so they are much easier to debug if something isn't working.    
