@@ -7,7 +7,7 @@ dysense/metadata/sensor_metadata.yaml
 which is described in the Metadata wiki page.  The easiest thing to do is to copy and paste the metadata for an existing sensor, and then modify it to match your sensor.
 
 ##Developing New Sensor
-Next you'll need to consider is what programming language you're going to use.  If you have a choice, then you should strongly consider writing your driver in python.   Python drivers can run as threads instead of processes, and so they are much easier to debug if something isn't working.    
+Next you'll need to consider what programming language you're going to use.  If you have a choice, then you should strongly consider writing your driver in python.   Python drivers can run as threads instead of processes, and so they are much easier to debug if something isn't working.    
 
 All of the generic sensor methods/data are contained in an abstract class called SensorBase.  This class contains the protocol to talk to the rest of the program, and it also contains the main thread loop, which is explained more below.   At the time this wiki page was last updated, the base class is implemented in both Python and C\#.  These files are located at
 dysense/sensor_base/  
@@ -19,7 +19,7 @@ Next you need to have a basic understanding of what's going on in the SensorBase
  * The first loop is in charge of receiving/handling messages from the SensorController, and for keeping the driver responsive.  
  * The second loop is in charge of reading data from the sensor, reporting it, and updating the state of the sensor. 
 
-You'll notice there are several methods that are called in the run() method that are not implemented in the base class.   For example setup(), request_new_data(), read_new_data(), close(), etc.  The idea is that your sensor driver will override these methods to interact with actual sensor hardware and report new data.   You can think about them as hooks that are automatically called at the correct time by the run() method.  You haven't done so already, it's probably easiest to understand this by looking through an existing sensor driver, for example _test_sensor_python_ located at dysense/sensors/test/.
+You'll notice there are several methods that are called in the run() method that are not implemented in the base class.   For example setup(), request_new_data(), read_new_data(), close(), etc.  The idea is that your sensor driver will override these methods to interact with actual sensor hardware and report new data.   You can think about them as hooks that are automatically called at the correct time by the run() method.  If you haven't done so already, it's probably easiest to understand this by looking through an existing sensor driver, for example _test_sensor_python_ located at dysense/sensors/test/.
 
 The most important thing to keep in mind is that the second loop (the one that request/reads new data) must not block so long that the first loop doesn't have time to run.  This means it's very important to use a timeout whenever you're waiting for new data.  The _max_read_new_data_period_ field of the SensorBase class is the value of how long you're allowed to take when reading data.   The IRT_UE driver located at sensors/irt/irt_ue.py has a good example of how to do this.   In the setup() method it sets the read timeout of the serial port to never be longer than _max_read_new_data_period_.  It also sets the write timeout on the serial port so it doesn't block forever if something goes wrong, for example the sensor is unplugged.
 
