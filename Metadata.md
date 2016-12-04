@@ -2,7 +2,7 @@ This page describes the contents of the sensor_metadata.yaml file located at dys
 
 The metadata contains several different parts:
 
-**sensor type** - unique name for the sensor driver (e.g. test_sensor_python).  Use all lowercase with underscores.
+**driver name** - unique name for the sensor driver (e.g. test_sensor_python).  Uses all lowercase with underscores.
 
 **version** - Version of the sensor metadata.  Should start at 1.0. If something is added to the metadata, but it's still compatible with old versions, then increment the minor version (e.g. 1.1).  If something is edited or removed, and is a breaking change, then increment the major version (e.g. 2.0)
 
