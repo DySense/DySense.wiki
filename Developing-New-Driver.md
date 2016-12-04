@@ -1,4 +1,4 @@
-Developing a driver for a new type of sensor isn't too difficult, especially after you've already done it once.  It does require being able to run the program from the source code, so if you've only been using the pre-built DySense.exe you'll need to follow the instructions in the Getting Started page for Installing from Source.   Creating a new driver involves three steps which are explained the sections below.
+Developing a driver for a new type of sensor isn't too difficult, especially after you've already done it once.  It does require being able to run the program from the source code, so if you've only been using the pre-built DySense.exe you'll need to follow the instructions in the Getting Started page for Installing from Source.   Creating a new driver involves three steps which are explained in the sections below.
 
 ##Describing Metadata
 The first step is to add a new entry to the file  
