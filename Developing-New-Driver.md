@@ -19,22 +19,22 @@ Next you need to have a basic understanding of what's going on in the SensorBase
  * The first loop is in charge of receiving/handling messages from the SensorController, and for keeping the driver responsive.  
  * The second loop is in charge of reading data from the sensor, reporting it, and updating the state of the sensor. 
 
-You'll notice there are several methods that are called in the run() method that are not implemented in the base class.   For example setup(), request_new_data(), read_new_data(), close(), etc.  The idea is that your sensor driver will override these methods to interact with actual sensor hardware and report new data.   You can think about them as hooks that are automatically called at the correct time by the run() method.  
+You'll notice there are several methods that are called in the run() method that are not implemented in the base class.   For example setup(), request_new_data(), read_new_data(), close(), etc.  The idea is that your sensor driver will override these methods to interact with actual sensor hardware and report new data.   You can think about them as hooks that are automatically called at the correct time by the run() method.  You haven't done so already, it's probably easiest to understand this by looking through an existing sensor driver, for example _test_sensor_python_ located at dysense/sensors/test/.
 
-The most important thing to keep in mind is that the second loop (the one that request/reads new data) must not block so long that the first loop doesn't have time to run.  This means it's very important to use a timeout whenever you're waiting for new data.  The _max_read_new_data_period_ field of the SensorBase class is the value of how long you're allowed to take when reading data.   The IRT_UE driver located at sensors/irt/irt_ue.py has a good example of how to do this.   In the setup() method it sets the read timeout of the serial port to never be longer than _max_read_new_data_period_.   
+The most important thing to keep in mind is that the second loop (the one that request/reads new data) must not block so long that the first loop doesn't have time to run.  This means it's very important to use a timeout whenever you're waiting for new data.  The _max_read_new_data_period_ field of the SensorBase class is the value of how long you're allowed to take when reading data.   The IRT_UE driver located at sensors/irt/irt_ue.py has a good example of how to do this.   In the setup() method it sets the read timeout of the serial port to never be longer than _max_read_new_data_period_.  It also sets the write timeout on the serial port so it doesn't block forever if something goes wrong, for example the sensor is unplugged.
 
 If you read the description for the read_new_data() method, you'll see that it needs to return the current state of the driver (e.g. normal, error, timed_out, etc).  This brings up an interesting point about whether the driver is returning _timed_out_ because 
  1. The driver didn't receive data from the sensor OR
- 2. The timeout occurred because the 1st loop needs to run.
+ 2. The timeout occurred because the first loop needs to run.
 
 The logic for determining this is contained in the SensorBase class, which means you don't need to do anything special, you just need to be aware that's how things work.   This is really the only tricky part, and you may need to read the last couple paragraphs a few more times, while also looking at the IRT_UE example, for it to make sense.   
 
-Next it's important to determine what sensor characteristics you're dealing with, and how that corresponds to setting up the SensorBase class.  
+Next it's important to determine what sensor characteristics you're dealing with, and how that corresponds to setting up the SensorBase class.  After you get done reading the following sections you should start your sensor driver.  Assuming you're not writing it in a new language, the easiest thing is to copy-paste an existing driver and then modify it. 
 
 ###Request-Type
 There are some sensors (for example the IRT_UE sensor) that require a request to be sent before the sensor returns data.   The run() method can automatically call the request_new_data() and read_new_data() methods at a consistent rate by 
-  1) Setting the _desired_read_period_ field to the rate you want to read data at
-  2) Setting the _throttle_sensor_read_ field to True
+ 1. Setting the _desired_read_period_ field to the rate you want to read data at
+ 2. Setting the _throttle_sensor_read_ field to True
 
 The other type of sensor just constantly sends out data (for example the Greenseeker NVDI sensor).  For these types of sensors only the read_new_data() method needs to be implemented.   These types of sensors should **set the _throttle_sensor_read_ field to False** which will allow the read_new_data() method to control how often it's run (the SensorBase will try to run it as fast as possible).   This is usually done by blocking until new data is received.    Since the _desired_read_period_ field is no longer used to determine how fast to call the read_new_data() method,  it is only used to determine when to complain about not receiving data.  So if you're expecting data from the sensor at around 10Hz, instead of setting the _desired_read_period_ to 0.1 seconds, you could set it to 1 second to complain about not receiving data after 1 second.   
 
@@ -57,3 +57,5 @@ At this point you're finished and you should be able to use the "Add Sensor" but
 In order to keep the documentation up-to-date you should also update the Sensor List wiki page.
 
 The Python SensorBase class uses some additional classes to talk to the SensorController, since those classes are also useful for the rest of the program.  The C\# SensorBase class, however, is stand-alone and implements this extra functionality directly in the base class.  For that reason, it is NOT advisable to try to port the Python SensorBase class, but rather one written in another language, such as the C\# version.  
+
+Use the SendText() method to print stuff out to the Message Center on the Sensor Viewer page on the GUI. 
