@@ -29,7 +29,7 @@ If you read the description for the read_new_data() method, you'll see that it n
 
 The logic for determining this is contained in the SensorBase class, which means you don't need to do anything special, you just need to be aware that's how things work.   This is really the only tricky part, and you may need to read the last couple paragraphs a few more times, while also looking at the IRT_UE example, for it to make sense.   
 
-Next it's important to determine what sensor characteristics you're dealing with, and how that corresponds to setting up the SensorBase class.  After you get done reading the following sections you should start your sensor driver.  Assuming you're not writing it in a new language, the easiest thing is to copy-paste an existing driver and then modify it. 
+Next it's important to determine what sensor characteristics you're dealing with, and how that corresponds to setting up the SensorBase class.  After you get done reading the following sections you should start writing your sensor driver.  Assuming you're not using a new language, the easiest thing is to copy-paste an existing driver and then modify it. 
 
 ###Request-Type
 There are some sensors (for example the IRT_UE sensor) that require a request to be sent before the sensor returns data.   The run() method can automatically call the request_new_data() and read_new_data() methods at a consistent rate by 
