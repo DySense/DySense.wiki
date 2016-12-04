@@ -35,12 +35,12 @@ There are also different tags that can be applied to sensor settings or output d
  * _max_value_ (optional) - largest allowed value
  * _tags_ (optional) - list of identifiers.  Right now the only supported tag is _changeable_ which indicates that the setting can be changed after the driver is already running.  This then must be supported by the sensor driver.  See test_sensor_python for an example of how to do this.
 
-**data** - list of the pieces of data that the sensor driver returns to the rest of the program.  The order is important because it must match the order that the sensor returns the data in.   It's important to know that UTC time and system time are the first two pieces of data passed back for every single sensor. This is a standard, and so those 2 pieces of data should not be listed here.
+**data** - list of the pieces of data that the sensor driver returns to the rest of the program.  The order is important because it must match the order that the driver returns the data in.   It's important to know that both UTC time and system time are the first two pieces of data passed back for every single driver. This is a standard, and so those 2 pieces of data should not be listed here.
  * _name_, _type_, _description_, _units_ - same as **settings** elements.
  * _decimal_places_ - for floating point numbers, this represents how many decimal places are significant. 
- * _tags_ - similar to sensor tags, this is a list giving special meaning to the piece of data.  The supported tags are
+ * _tags_ - list of identifiers giving special meaning to the piece of data.  The supported tags are
       * _position_x_ (or y or z) - must be specified if the _position_ tag is used on the sensor.  These must correspond to latitude, longitude, and altitude.  The are named generically (x, y, z) because program used to support more than LLA, but not anymore.
       * _roll_, _pitch_, _yaw_ - means the piece of data can be used to measure the Euler angle of the platform.
       * _height_ - means the piece of data can be used to measure the height of the platform above the ground.  This applies to distance sensors.  
 
-**special_commands** - list of commands that can be sent to sensor driver, that are specific to this type of driver.
+**special_commands** - list of commands that can be sent to sensor driver, that are specific to the type of driver.
