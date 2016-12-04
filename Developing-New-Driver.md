@@ -7,7 +7,7 @@ dysense/metadata/sensor_metadata.yaml
 which is described in the Metadata wiki page.  The easiest thing to do is to copy and paste the metadata for an existing sensor, and then modify it to match your sensor.
 
 ##Developing New Sensor
-The first thing you have to consider is what programming language you're going to use.  If you have a choice, then you should strongly consider writing your driver in python.   Python drivers can run as threads instead of processes, and so they are much easier to debug if something isn't working.    
+Next you'll need to consider is what programming language you're going to use.  If you have a choice, then you should strongly consider writing your driver in python.   Python drivers can run as threads instead of processes, and so they are much easier to debug if something isn't working.    
 
 All of the generic sensor methods/data are contained in an abstract class called SensorBase.  This class contains the protocol to talk to the rest of the program, and it also contains the main thread loop, which is explained more below.   At the time this wiki page was last updated, the base class is implemented in both Python and C\#.  These files are located at
 dysense/sensor_base/  
