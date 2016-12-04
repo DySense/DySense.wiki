@@ -24,8 +24,8 @@ You'll notice there are several methods that are called in the run() method that
 The most important thing to keep in mind is that the second loop (the one that request/reads new data) must not block so long that the first loop doesn't have time to run.  This means it's very important to use a timeout whenever you're waiting for new data.  The _max_read_new_data_period_ field of the SensorBase class is the value of how long you're allowed to take when reading data.   The IRT_UE driver located at sensors/irt/irt_ue.py has a good example of how to do this.   In the setup() method it sets the read timeout of the serial port to never be longer than _max_read_new_data_period_.   
 
 If you read the description for the read_new_data() method, you'll see that it needs to return the current state of the driver (e.g. normal, error, timed_out, etc).  This brings up an interesting point about whether the driver is returning _timed_out_ because 
- 1) The driver didn't receive data from the sensor OR
- 2) The timeout occurred because the 1st loop needs to run.
+ 1. The driver didn't receive data from the sensor OR
+ 2. The timeout occurred because the 1st loop needs to run.
 
 The logic for determining this is contained in the SensorBase class, which means you don't need to do anything special, you just need to be aware that's how things work.   This is really the only tricky part, and you may need to read the last couple paragraphs a few more times, while also looking at the IRT_UE example, for it to make sense.   
 
@@ -43,3 +43,17 @@ Some sensors (like GPS) produce UTC time-stamps, rather than requiring them.  If
 
 ###Data vs. Files
 Some sensors just deal with simple data (int, strings, floats, etc), while some also require that files be saved, for example camera images.   In this case it's usually idea to have an _output_data_directory_ metadata setting so the user can provide a directory to save images.   The _default_data_directory_ field of the SensorBase class should be set to this user-provided directory.  Once a session starts, however, the controller with send a new directory location where all the data should be stored for that session.  This automatically created directory path will be set to the _override_data_file_directory_ field.  As far as your driver is concerned, it should use the _current_data_file_directory_ property of the SensorBass class, which will return the session directory if there is one, or the default directory otherwise.   The driver is in charge of actually creating the directory if doesn't exist before saving files there.  The kinectv2_msdk has a good example of this. 
+
+
+##Telling DySense Driver Location
+The last step is to open the file 
+dysense/core/sensor_creation.py
+
+and you should see a lot of conditional statements in the create_sensor() method.  You'll create a new "if" statement for your sensor.  If your driver is written in python then copy-paste an example that uses the  SensorDriverThread class, such as the test_sensor_python.   If your driver is written in another language, then copy-paste an example that uses the SensorDriverProcess class, such as the kinectv2_msdk.  Compared to the other steps this should be pretty straightforward.  
+
+At this point you're finished and you should be able to use the "Add Sensor" button on the GUI to test your sensor.
+
+##Other Considerations
+In order to keep the documentation up-to-date you should also update the Sensor List wiki page.
+
+The Python SensorBase class uses some additional classes to talk to the SensorController, since those classes are also useful for the rest of the program.  The C\# SensorBase class, however, is stand-alone and implements this extra functionality directly in the base class.  For that reason, it is NOT advisable to try to port the Python SensorBase class, but rather one written in another language, such as the C\# version.  
