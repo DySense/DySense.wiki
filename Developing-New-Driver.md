@@ -54,6 +54,8 @@ and you should see a lot of conditional statements in the create_sensor() method
 At this point you're finished and you should be able to use the "Add Sensor" button on the GUI to test your sensor.
 
 ##Other Considerations
+If you're not an administrator on the project, then please create a new Pull-Request on github that includes your new sensor driver so others can use it too.
+
 In order to keep the documentation up-to-date you should also update the Sensor List wiki page.
 
 The Python SensorBase class uses some additional classes to talk to the SensorController, since those classes are also useful for the rest of the program.  The C\# SensorBase class, however, is stand-alone and implements this extra functionality directly in the base class.  For that reason, it is NOT advisable to try to port the Python SensorBase class, but rather one written in another language, such as the C\# version.  
