@@ -3,7 +3,7 @@ This page lists which sensor types are supported right now, in alphabetical orde
 ###Canon EDSDK
 Supports the Canon EOS line of cameras.  Rather than saving the images to a SD/CF card, the images are downloaded from the camera and automatically renamed.  This driver was developed using both the Canon 7D and Rebel t5i cameras.  The camera is intended to operate in Manual mode, but it appears to also work in other modes.  
 
-This driver is written in C\# using the .NET framework so it can only be used on a Windows computer.  The actual SDK isn't publicly released by Canon, so you must request it from their website.  Once you have it simply copy the contents of /EDSDK/EDSDK/Dll to /DySense/sensors/camera/canon_edsdk/
+This driver is written in C\# using the .NET framework so it can only be used on a Windows computer.  The actual SDK isn't publicly released by Canon, so you must request it from their website.  Once you have it, simply copy the contents of /EDSDK/EDSDK/Dll to /DySense/sensors/camera/canon_edsdk/
 
 To setup the camera, first power it on in Manual mode and connect it to the computer over USB.  Once you click _setup_ on the DySense GUI the sensor driver should automatically detect the camera and display in the Message Center something like "Not connecting to camera because serial number (19741891) doesn't match driver."   Next copy the number in parenthesis (i.e. 19741891) to the clipboard, close the driver, and paste the number in the _Serial Number_ setting box.   Once you setup the driver again you should see "Found matching serial number. Camera connected." which means the computer can now talk to the camera.   Definitely save this updated driver with a configuration file so you don't have to repeat this step every time you want to collect data.
  
@@ -29,9 +29,9 @@ The GGA message can optionally be used to monitor the number of satellites and c
  2. Differential Fix (DGPS)
  3. Precise Positioning System (PPS)
  4. Fixed Real-Time Kinematic (RTK)
- 5. Float/Location RTK or OmniStart
+ 5. Float/Location RTK or OmniSTAR
 
-It will also show the corresponding number in the message console once started up.  For example "Current fix: DGPS (2)".
+It will also show the corresponding number in the Message Center once started up.  For example "Current fix: DGPS (2)".
 
 If you're using RTK you want a Fixed RTK (4), not a Float solution (5)
 
