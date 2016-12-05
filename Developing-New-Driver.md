@@ -27,7 +27,9 @@ If you read the description for the read_new_data() method, you'll see that it n
  1. The driver didn't receive data from the sensor OR
  2. The timeout occurred because the first loop needs to run.
 
-The logic for determining this is contained in the SensorBase class, which means you don't need to do anything special, you just need to be aware that's how things work.   This is really the only tricky part, and you may need to read the last couple paragraphs a few more times, while also looking at the IRT_UE example, for it to make sense.   
+The logic for determining this is contained in the SensorBase class, which means you don't need to do anything special, you just need to be aware that's how things work.  This is really the only tricky part, and you may need to read the last couple paragraphs a few more times, while also looking at the IRT_UE example, for it to make sense.   
+
+There are cases where you may not want this added logic, and you want it so if the driver says it's timed-out, then it's actually timed-out.  In this case simply set the _decide_timeout_ field to False.
 
 Next it's important to determine what sensor characteristics you're dealing with, and how that corresponds to setting up the SensorBase class.  After you get done reading the following sections you should start writing your sensor driver.  Assuming you're not using a new language, the easiest thing is to copy-paste an existing driver and then modify it. 
 
