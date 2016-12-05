@@ -85,6 +85,6 @@ This sensor is for a Sonar QE sensor from Banner Engineering, attached to a micr
 
 This is not a real sensor, but rather is a driver that produces fake data, mostly random numbers, for testing DySense.
 
-###Test Sensor C\#
+###Test Sensor C#
 
 Same concept as the test sensor in Python, but sensor has not been updated recently and will not work.
