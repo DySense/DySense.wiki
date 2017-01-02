@@ -11,7 +11,6 @@ Existing in-house data collection programs are typically setup for a certain set
  * *Live Monitoring* - allows user to view live sensor data and notifies user of any issues
  * *Dynamic* - sensors can be easily added/removed as the program is running, and it's possible to add new types of sensors without manually changing the user-interface.
  * *Accurate* - uses the computer clock along with a UTC time source to more precisely time-stamp data samples and can also account for variations in sensor orientation (roll, pitch, yaw)
- * *Distributed* - allows users to remotely interact with sensors or combine multiple computers for more processing power, bandwidth, etc [this feature is still under development]
  * *Community Based* - growing collection of well tested sensor drivers 
 
 #DySense Basics
