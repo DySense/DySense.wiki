@@ -26,7 +26,7 @@ Sensor Drivers typically use lower level Device Drivers (like for a serial port)
 The Sensor Controller is in charge of all interactions with the Sensor Drivers. For example starting each driver, monitoring driver status, etc.  There's typically only one Controller for each computer that has sensors hooked up to it.  
 
 ##Session
-A session is a continuous period of collecting data from one or more sensors.  When the user starts a new session DySense creates a new 'session folder' that contains all the files associated with session.  Those files included sensor logs, sensor data files, session metadata, etc.  A description of the output folder structure is discussed in the DySense Output wiki page.
+A session is a continuous period of collecting data from one or more sensors.  When the user starts a new session DySense creates a new 'session folder' that contains all the files associated with session.  Those files include sensor logs, sensor data files, session metadata, etc.  A description of the output folder structure is discussed in the DySense Output wiki page.
 
 #Getting Started With DySense?
 Please see the 'Getting Started' wiki page for details on using DySense for the first time.
