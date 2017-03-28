@@ -1,6 +1,6 @@
 Understanding the main coordinate frames used by DySense is an important part of being able to use the program effectively.  As a quick reminder every coordinate frame has an origin and a set of 3 axes, X Y and Z.   Typically coordinate frames are attached to different object (bodies) that you care about.  In DySense these objects are sensors, the platform and the world.   
 
-#Platform Coordinate Frame
+# Platform Coordinate Frame
 
 The platform frame is fixed to the platform holding the sensors. The positive axes are
 
@@ -20,11 +20,11 @@ Note that the Z axis is usually, but not always, pointing at the ground.  For ex
 
 For platforms that don't have a clear "front" such as gantries or static platforms, you must simply choose a front direction and stick to that convention.  
    
-#Sensor Offset Coordinate Frame
+# Sensor Offset Coordinate Frame
 
 This is the exact same as the platform frame (forward-right-down, fixed to platform), except that origin is chosen by the user.  All sensor offsets are measured in this frame.  For example in the image above, it's more convenient to pick one of the two antennas as the origin (0,0,0) and measure all sensors relative to that antenna, rather than the average antenna location which may just be a point in the air. 
 
-#Sensor Coordinate Frame
+# Sensor Coordinate Frame
 
 The sensor coordinate frame is fixed to the body of the sensor.  Each sensor has its own frame with the positive axes defined as
 
@@ -49,13 +49,13 @@ Examples of these 3 types of sensors are shown below.
 
 This frame definition is chosen so that when sensors are attached to the platform in a normal way, that is facing forward and measuring something on the ground, the sensor XYZ axes and the platform XYZ axes are going in the same directions.  That is the "top" of the sensor is in the "forward" direction.
 
-#World Coordinate Frame
+# World Coordinate Frame
 
 The standard world frame used by DySense is Latitude, Longitude, Altitude (XYZ) defined relative to the WGS84 datum.   Latitude and longitude are always specified by degrees and altitude is the distance (in meters) above the ellipsoid, not above mean sea level.  
 
 [[images/lat_lon.png]]
 
-#Local Coordinate Frame
+# Local Coordinate Frame
 
 In some parts of the program, for example in the "map" displayed in the DySense GUI, it's useful to use a local coordinate system that's tangent to the earth.   
 
