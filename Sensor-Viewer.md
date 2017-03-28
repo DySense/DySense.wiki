@@ -1,6 +1,6 @@
 The Sensor Viewer is used to interact with individual sensors.  To access the Sensor Viewer, click on a sensor name in the sensor list on the left hand side of the GUI.   Each part of the screen is split up into different labeled boxes which correspond to each of the sections below.  
 
-##Current Status
+## Current Status
 
 Quick overview of the current status of the sensor driver.  
 
@@ -16,15 +16,15 @@ Quick overview of the current status of the sensor driver.
 
 * **Saving** - whether or not the sensor data will be logged to a file _if a session is active_.   
 
-##Common Settings
+## Common Settings
 
 Settings that every sensor has in common.  These fields directly correspond with the information that is entered when the sensor is first added.  The 'Tag' field can be edited, but the sensor name and type cannot.  
 
-##Settings
+## Settings
 
 Settings that are specific to the type of the sensor.   If the window size is too small you may need to scroll down to see the additional settings.   Some of these settings, especially the ones that deal with monitoring the data (e.g. GPS fix type), are optional.
 
-##Position / Orientation Offsets
+## Position / Orientation Offsets
 
 These are important to set correctly.   If you haven't read the Coordinate Frames wiki page yet, then do so now.    
 
@@ -32,7 +32,7 @@ These are important to set correctly.   If you haven't read the Coordinate Frame
 
 **Orientation Offsets** - these are standard roll-pitch-yaw angles measured relative to the platform.  All three of these angles can be left as zero for simple sensors that point straight at the ground.  For sensors such as cameras, the yaw offset may need to be changed to either +90 or -90 depending on how the sensor is mounted.  See the Orientation wiki page for more details on determining the sign and magnitude of these offsets.
 
-##Message Center
+## Message Center
 
 Two types of messages show up here.
 
@@ -40,14 +40,14 @@ Two types of messages show up here.
 
 **Driver Messages** - these are messages sent directly by the driver.  For a GPS driver this could be reporting the current fix.
 
-##Data
+## Data
 
 Live view of the most recent data reported by the sensor.   Note that if a sensor has "bad_data_quality" then the data will still show up here, but it will not be used/saved by the rest of the program.  If the window size is too small to see all the data, then use the "Sensor Data" button on the Main Menu to see all sensor data at once in a grid view.  
 
-##Commands
+## Commands
 
 Generic commands that can be sent to any type of sensor.   Setup/Close refer to creating or shutting down the sensor driver program, while Start/Pause refer to the Saving state of the sensor.  
 
-##Special Commands
+## Special Commands
 
 Commands that are specific to the type of sensor.   If a sensor driver doesn't accept any special commands, then this box will not show up on the Sensor Viewer.  
