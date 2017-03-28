@@ -1,6 +1,6 @@
 Orientation allows us to describe how one body (or coordinate frame) is oriented relative to another frame.  If you haven't read the Coordinate Frame wiki page yet then do that now.   There are many different ways to describe orientation, but in DySense the only description that's a good fit is Euler angles which are explained more below.
 
-#Why do we care about orientation?
+# Why do we care about orientation?
 
 If we know the XYZ coordinates of a sensor, that's only half the story.  To fully describe how a sensor is positioned in the world we need to describe both its location and orientation.   For some applications where accuracy isn't critical and sensors are always pointed straight at the ground and facing forward, then orientation may not be useful. 
 
@@ -12,7 +12,7 @@ Below are some applications where you would care about knowing the orientation o
 
 If you don't care about orientation that's perfectly fine! Orientation is optional in DySense.  If the orientation of the platform or sensor isn't measured then it's stored as "not a number" NaN.
 
-#Representing Orientation
+# Representing Orientation
 
 In DySense, orientation is represented as Euler angles, which is a sequence of 3 rotations.   It's much easier to visualize this, which wikipedia already does really well, so check out the link.
 
